@@ -4,6 +4,7 @@ import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
 import ProjectDetailsPage from "./components/Portfolio";
 import Main from "./pages/Main";
 import Footer from "./components/Footer";
+import { Analytics } from "@vercel/analytics/react";
 
 function App() {
   const [loading, setLoading] = useState(true);
@@ -30,6 +31,7 @@ function App() {
               />
             </Routes>
             <Footer />
+            <Analytics />
           </>
         )}
       </div>
