@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import "./App.css";
 import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
+import { Analytics } from "@vercel/analytics/react";
 import ProjectDetailsPage from "./components/Portfolio";
 import Main from "./pages/Main";
 import Footer from "./components/Footer";
@@ -32,6 +33,7 @@ function App() {
             <Footer />
           </>
         )}
+        <Analytics />
       </div>
     </Router>
   );
