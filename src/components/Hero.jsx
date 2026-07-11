@@ -78,22 +78,26 @@ function Hero() {
         Ideas to Life,
         <br /> One Line of Code at a Time.
       </p>
+
+
+      {/* UPDATED: Matches new tech stack focus */}
       <p
         style={{ animationDelay: `${delay + 500}ms` }}
-        className="text-sm md:text-[1.1rem] text-tertiary font-normal fade-in-down opacity-0 mb-1"
+        className="text-sm md:text-[1.1rem] text-tertiary font-normal fade-in-down opacity-0 mb-2"
       >
-        <span className="text-white text-xl md:text-[2rem]"> 🧑🏻‍💻 </span>Currently
+        <span className="text-white text-xl md:text-[1.75rem]"> 🧑🏻‍💻 </span>Currently
         specializing in{" "}
-        <span className="text-secondary font-semibold">FullStack</span> (Mern
-        Stack)
+        <span className="text-secondary font-semibold">FullStack</span> (Next.js, Node.js, .NET)
       </p>
+
+      {/* UPDATED: Matches new Master's degree education */}
       <p
         style={{ animationDelay: `${delay + 600}ms` }}
         className="text-sm md:text-[1.1rem] -mt-2 text-tertiary font-normal mb-10 fade-in-down opacity-0"
       >
-        <span className="text-white text-xl md:text-[2rem]"> 🎓 </span> I hold a{" "}
-        <span className="text-secondary font-semibold">Licence </span>
-        degree in Information Technology from University <br /> Abdelhamid
+        <span className="text-white text-xl md:text-[1.75rem]"> 🎓 </span> Currently pursuing a{" "}
+        <span className="text-secondary font-semibold">Master's </span>
+        degree in Computer Science at University <br /> Abdelhamid
         Mehri.
       </p>
       <div className="flex flex-col md:flex-row gap-4 items-center w-full">

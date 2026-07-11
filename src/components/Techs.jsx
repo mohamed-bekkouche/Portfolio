@@ -8,23 +8,24 @@ import {
   SiMysql,
   SiTailwindcss,
   SiStripe,
-  SiChartdotjs,
+  SiDotnet,
+  SiPostgresql,
 } from "react-icons/si";
-import { TbBrandReactNative } from "react-icons/tb";
+import { TbBrandCSharp, TbBrandReactNative } from "react-icons/tb";
 
 const techs = [
-  { id: 0, name: "JavaScript", icon: <FaJs /> },
-  { id: 1, name: "TypeScript", icon: <SiTypescript /> },
-  { id: 2, name: "React Js", icon: <FaReact /> },
-  { id: 8, name: "Tailwind", icon: <SiTailwindcss /> },
-  { id: 3, name: "Next Js", icon: <SiNextdotjs /> },
-  { id: 4, name: "Node Js", icon: <FaNodeJs /> },
-  { id: 5, name: "Express Js", icon: <SiExpress /> },
-  { id: 6, name: "MongoDB", icon: <SiMongodb /> },
-  { id: 7, name: "MySQL", icon: <SiMysql /> },
-  { id: 9, name: "Stripe", icon: <SiStripe /> },
-  { id: 10, name: "Chart Js", icon: <SiChartdotjs /> },
-  { id: 11, name: "React Native", icon: <TbBrandReactNative /> },
+  { id: 0, name: "C Sharp", icon: <TbBrandCSharp /> },
+  { id: 1, name: ".NET", icon: <SiDotnet /> },
+  { id: 2, name: "JavaScript", icon: <FaJs /> },
+  { id: 3, name: "TypeScript", icon: <SiTypescript /> },
+  { id: 4, name: "React Js", icon: <FaReact /> },
+  { id: 6, name: "Next Js", icon: <SiNextdotjs /> },
+  { id: 7, name: "Node Js", icon: <FaNodeJs /> },
+  { id: 8, name: "Express Js", icon: <SiExpress /> },
+  { id: 9, name: "MongoDB", icon: <SiMongodb /> },
+  { id: 10, name: "PostgreSQL", icon: <SiPostgresql /> },
+  { id: 11, name: "Stripe", icon: <SiStripe /> },
+  { id: 12, name: "React Native", icon: <TbBrandReactNative /> },
 ];
 
 const Techs = () => {
