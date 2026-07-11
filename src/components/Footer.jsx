@@ -13,7 +13,7 @@ const socials = [
   },
   {
     icon: FaEnvelope,
-    href: "mailto:mohamed.bekkouche@univ-constantine2.dz",
+    href: "mailto:mohamedbekkouche0302@gmail.com",
     label: "Email",
   },
   {

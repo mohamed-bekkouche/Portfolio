@@ -1,4 +1,4 @@
-import { FaEnvelope, FaGithub, FaLinkedin } from "react-icons/fa";
+import { FaEnvelope, FaGithub, FaLinkedin, FaFilePdf } from "react-icons/fa"; // Added FaFilePdf
 import { useEffect, useRef } from "react";
 import useMediaQuery from "../hooks/useMediaQuery";
 import { motion } from "framer-motion";
@@ -119,10 +119,20 @@ function Hero() {
 
         <a
           style={{ animationDelay: `${delay + 800}ms` }}
-          href="mailto:mohamed.bekkouche@univ-constantine2.dz"
+          href="mailto:mohamedbekkouche0302@gmail.com"
           className="w-[90%] md:w-auto bg-[#171818] text-white font-bold text-[1.05rem] hover:bg-[#2d2f32] flex justify-center items-center gap-2 px-4 py-[10px] rounded-lg duration-200 fade-in-down opacity-0"
         >
           <FaEnvelope className="text-secondary text-[1.3rem]" /> Email
+        </a>
+
+        {/* --- NEW RESUME DOWNLOAD BUTTON --- */}
+        <a
+          style={{ animationDelay: `${delay + 850}ms` }}
+          href="/files/resume.pdf" 
+          download="Bekkouche_Mohamed_Resume.pdf"
+          className="w-[90%] md:w-auto bg-[#3ccf92] text-primary font-bold text-[1.05rem] hover:bg-[#3ccf92d4] flex justify-center items-center gap-2 px-4 py-[10px] rounded-lg duration-200 fade-in-down opacity-0"
+        >
+          <FaFilePdf className="text-primary text-[1.3rem]" /> Resume
         </a>
       </div>
     </div>
